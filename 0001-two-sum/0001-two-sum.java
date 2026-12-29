@@ -6,7 +6,7 @@ class Solution {
 
         int n = nums.length;
 
-        // Store value and original index
+        // Step 1: Store values and original indices
         int[][] arr = new int[n][2];
 
         for (int i = 0; i < n; i++) {
@@ -14,9 +14,10 @@ class Solution {
             arr[i][1] = i;
         }
 
-        // Sort according to values
+        // Step 2: Sort according to values
         Arrays.sort(arr, (a, b) -> Integer.compare(a[0], b[0]));
 
+        // Step 3: Two pointers
         int left = 0;
         int right = n - 1;
 
