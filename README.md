@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/2559swati/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0075-sort-colors](https://github.com/2559swati/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/2559swati/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/2559swati/LeetCode-Solutions/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/2559swati/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/2559swati/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/2559swati/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/2559swati/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/2559swati/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0705-design-hashset](https://github.com/2559swati/LeetCode-Solutions/tree/master/0705-design-hashset) |
 ## Linked List
@@ -68,11 +70,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/2559swati/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/2559swati/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 ## Sorting
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/2559swati/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/2559swati/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/2559swati/LeetCode-Solutions/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/2559swati/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/2559swati/LeetCode-Solutions/tree/master/0268-missing-number) |
@@ -105,4 +109,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/2559swati/LeetCode-Solutions/tree/master/0075-sort-colors) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/2559swati/LeetCode-Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/2559swati/LeetCode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
